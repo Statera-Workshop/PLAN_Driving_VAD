@@ -1,0 +1,17 @@
+{
+ "name": "drv4_vad",
+ "group": "P4_DRIVE",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean trajectory",
+ "metric": "val way point error in m, 0.5-2 s ahead (lower is better)",
+ "value": 0.749,
+ "chance": 6.0349,
+ "first10_loss": 3.17678,
+ "last10_loss": 0.84888,
+ "gpu_h": 0.056,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 18:26",
+ "notes": "VAD (Jiang et al. 2023): vectorised agents with motion, an ego query that attends to the agents and the bird's-eye view, collision constraint. Workshop: no vectorised map; per step [0.179, 0.479, 0.899, 1.439], reference [2.417, 4.833, 7.244, 9.645]; with the images of other frames 0.7468; continuing the last 0.5 s 0.583 m (uses the measured speed); 4905 train / 813 val windows, 10000 steps, batch 6; peak VRAM 2.1 GiB; seed 777"
+}
